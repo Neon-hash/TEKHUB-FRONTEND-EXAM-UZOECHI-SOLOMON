@@ -15,6 +15,11 @@ body{
     width: 100%;
     height: 100vh;
     background-color: var(--bg);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{ 
+    width: 100%;
 }
 
 /* Header */
@@ -30,6 +35,7 @@ header{
 
 .hamburger{
     display: none;
+    color: var(--h1-pcolor);
 }
 
 .nav_cart{
@@ -94,4 +100,155 @@ header{
     cursor: pointer;
 
     text-align: center;
+}
+
+/* Home */
+.home{
+    background-image: url(/assets/images/hero/hero.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 75vh;
+    padding: 30px;
+}
+
+/* Hero */
+.hero{
+    color: var(--h1-pcolor);
+}
+
+.hero span{
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero h1{
+    letter-spacing: 1px;
+    span{
+        color: var(--orangebg);
+    }
+}
+
+.hero p{
+    font-weight: 200;
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+.review{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-top: 8px;
+    span{
+        position: relative;
+        left: 8px;
+    }
+}
+
+.review img{
+    width: 1%;
+}
+
+.hero figure{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+/* Hero buttons */
+.hero_btns{
+    display: flex;
+    gap: 12px;
+}
+
+.hero_btns button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 12%;
+    height: 38px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.hero_btns button img{
+    width: 15%;
+}
+
+#buy{
+    background-color: var(--orangebg);
+    color: var(--h1-pcolor);
+    border: none;
+    border-radius: 12px;
+}
+
+#explore{
+    background-color: transparent;
+    color: var(--h1-pcolor);
+    border: 1px solid var(--h1-pcolor);
+    border-radius: 12px;
+}
+
+/* SECOND SECTION */
+.collections{
+    border: 1px solid var(--h1-pcolor);
+    padding: 20px;
+}
+.head-category{
+    color: var(--h1-pcolor);
+    display: flex;
+    justify-content: space-between;
+    h1{
+        font-size: 20px;
+    }
+}
+
+
+/* Responsive Media Queries */
+/* Mobile */
+@media (max-width:575px) {
+    header{
+        height: 10svh;
+        /* padding: 18px; */
+    }
+    .hamburger{
+        display: block;
+        position: relative;
+        left: 180px;
+    }
+
+    .nav_links{
+        flex-direction: column;
+    }
+
+    .cart_shop{
+        flex-direction: column;
+    }
+
+    .cart{
+        display: none;
+    }
+
+    .nav_cart{
+        flex-direction: column;
+        background-color: #2f424e;
+
+        width: 100vw;
+
+        position: relative;
+        top: 280px;
+        right: -240px;
+
+        transition: 0.3s ease-in-out;
+    }
+
+    .nav_cart.active{
+        right: 0;
+    }
+
+    .home{
+        background-size: contain;
+        width: 100vw;
+        min-height: 100svh;
+    }
 }
